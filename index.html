@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أحمد عاطف · مطوّر برمجيات</title>
+<meta name="description" content="أحمد عاطف، مطوّر برمجيات من القاهرة. تطبيقات ويندوز بالعربي، مواقع Next.js، وأنظمة بتشتغل بالكاميرا والباركود.">
+<meta name="theme-color" content="#141312">
+<meta property="og:type" content="website">
+<meta property="og:title" content="أحمد عاطف · مطوّر برمجيات">
+<meta property="og:description" content="ببني أدوات بتشتغل: تطبيقات ويندوز، مواقع Next.js، وأنظمة بتقرا من الكاميرا.">
+<meta property="og:locale" content="ar_EG">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="أحمد عاطف · أول الصفحة">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">أحمد عاطف</span>
+    </a>
+    <nav class="nav" aria-label="أقسام الموقع">
+      <a href="#work">الشغل</a>
+      <a href="#about">عني</a>
+      <a href="#tools">أدوات</a>
+      <a href="#stack">بشتغل بإيه</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-accent btn-sm" href="https://wa.me/201125361945?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%AA%D9%81%D9%88%D9%84%D9%8A%D9%88%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AA%D9%83%D9%84%D9%85%20%D9%85%D8%B9%D8%A7%D9%83." target="_blank" rel="noopener">واتساب</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="القائمة">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav aria-label="أقسام الموقع">
+    <a href="#work"><span class="mm-num">01</span> الشغل</a>
+    <a href="#about"><span class="mm-num">02</span> عني</a>
+    <a href="#tools"><span class="mm-num">03</span> أدوات</a>
+    <a href="#stack"><span class="mm-num">04</span> بشتغل بإيه</a>
+    <a href="#contact"><span class="mm-num">05</span> تواصل</a>
+  </nav>
+  <div class="mm-foot">
+    <a href="https://wa.me/201125361945" target="_blank" rel="noopener">واتساب</a>
+    <a href="mailto:kedzzoy@gmail.com">الإيميل</a>
+    <a href="https://github.com/expandaa" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</div>
+
+<main>
+  <section class="hero" id="top">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <p class="pill" data-reveal><i class="dot" aria-hidden="true"></i> القاهرة، مصر</p>
+      <h1 class="hero-title" id="heroTitle">
+        <span class="line"><span id="heroLine">ببني أدوات، مش&nbsp;ديمو.</span></span>
+      </h1>
+      <div class="hero-bottom">
+        <div class="hero-lead">
+          <p class="hero-sub" data-reveal>
+            مطوّر برمجيات من القاهرة. ببني تطبيقات ويندوز بالعربي، ومواقع ويب،
+            وأنظمة بتقرا من الكاميرا والباركود وبتشتغل على أرض الواقع.
+          </p>
+          <div class="hero-actions" data-reveal>
+            <a class="btn btn-accent" href="#work">
+              شوف الشغل
+              <span class="btn-arrow" aria-hidden="true">↙</span>
+            </a>
+            <a class="btn btn-ghost" href="#contact">كلّمني</a>
+          </div>
+        </div>
+        <dl class="hero-meta" data-reveal>
+          <div><dt>مشاريع وأدوات</dt><dd id="metaProjects">12</dd></div>
+          <div><dt>شغال على</dt><dd>ويندوز + ويب</dd></div>
+          <div><dt>اللغة</dt><dd>عربي RTL أولًا</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="scroll-cue" aria-hidden="true"><span>انزل</span><i></i></div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track" id="tickerTrack"></div>
+  </div>
+
+  <section class="section about" id="about">
+    <div class="wrap about-grid">
+      <div class="about-copy">
+        <p class="label" data-reveal><i class="dot" aria-hidden="true"></i> عني</p>
+        <h2 class="h2" data-reveal>بشتغل على الحاجة<br>اللي بتتعب الناس كل يوم.</h2>
+        <p data-reveal>
+          أنا أحمد. ببني برمجيات من الأول للآخر: الواجهة، الباك-إند، قاعدة البيانات،
+          وطريقة التسليم. أغلب اللي بعمله بيبدأ من مشكلة عربية ومفيش لها حل جاهز:
+          ملفات ويندوز مبعترة، صيدلية محتاجة تعرف الدوا بالباركود، جراج محتاج يعرف
+          كل عربية داخلة وخارجة، وطالب محتاج يذاكر كلمات إنجليزي من غير ما يمل.
+        </p>
+        <p data-reveal>
+          بفضّل الحل البسيط اللي بيشتغل على الحل الذكي اللي لسه مش مخلص.
+          وكل حاجة هنا اتعملت، مش واخدة من قالب.
+        </p>
+      </div>
+      <div class="stats" id="stats" aria-label="أرقام سريعة"></div>
+    </div>
+  </section>
+
+  <section class="section work" id="work">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="label" data-reveal><i class="dot" aria-hidden="true"></i> الشغل</p>
+          <h2 class="h2" data-reveal>مشاريع اتبنت واتستخدمت.</h2>
+        </div>
+        <div class="work-count" data-reveal>
+          <span class="mono" id="workCounter">01</span>
+          <span class="mono muted">/ <span id="workTotal">07</span></span>
+        </div>
+      </div>
+      <div class="stack" id="projectStack"></div>
+    </div>
+  </section>
+
+  <section class="section tools" id="tools">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="label" data-reveal><i class="dot" aria-hidden="true"></i> أدوات</p>
+          <h2 class="h2" data-reveal>حاجات صغيرة بتخلّص شغل.</h2>
+        </div>
+      </div>
+      <div class="tool-list" id="toolList"></div>
+    </div>
+  </section>
+
+  <section class="section stack-section" id="stack">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="label" data-reveal><i class="dot" aria-hidden="true"></i> بشتغل بإيه</p>
+          <h2 class="h2" data-reveal>الطبقات اللي بيني وبين الشغل.</h2>
+        </div>
+      </div>
+      <div class="cap-grid">
+        <article class="cap" data-reveal>
+          <span class="cap-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2.5" y="4" width="19" height="12.5" rx="2"/><path d="M8 20.5h8M12 16.5v4"/></svg>
+          </span>
+          <h3>تطبيقات ويندوز</h3>
+          <p>Python وPySide6، واجهات عربية RTL بتشتغل على جهاز المستخدم من غير نت، مع أدوات زي فرز الملفات وفحص الجهاز.</p>
+        </article>
+        <article class="cap" data-reveal>
+          <span class="cap-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 6 2.5 12 8 18M16 6l5.5 6L16 18"/></svg>
+          </span>
+          <h3>مواقع وواجهات</h3>
+          <p>Next.js وReact وTypeScript وTailwind، مع سيرفر وأداء ومقاسات موبايل من أول يوم.</p>
+        </article>
+        <article class="cap" data-reveal>
+          <span class="cap-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3.2"/><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/></svg>
+          </span>
+          <h3>كاميرا ورؤية</h3>
+          <p>قراءة الباركود، التعرّف على الصور، وتتبّع حركة العربية بين البايات من مسار الكاميرا.</p>
+        </article>
+        <article class="cap" data-reveal>
+          <span class="cap-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg>
+          </span>
+          <h3>بيانات وحسابات</h3>
+          <p>Supabase وNeon Postgres وDrizzle، مع صلاحيات RLS وملفات وPDF متخزنة ومحمية.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section process">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="label" data-reveal><i class="dot" aria-hidden="true"></i> طريقة الشغل</p>
+          <h2 class="h2" data-reveal>تلات خطوات، من غير لف.</h2>
+        </div>
+      </div>
+      <ol class="steps">
+        <li data-reveal><span class="mono">01</span><h3>نفهم المشكلة</h3><p>أقعد معاك وأفهم الشغل بيمشي إزاي فعلًا، وبعدين نحدد أول نسخة بتوفر وقت من أول أسبوع.</p></li>
+        <li data-reveal><span class="mono">02</span><h3>أبني نسخة تشتغل</h3><p>مش موك-أب. نسخة حقيقية تشوفها وتجرّبها، وأعدّل عليها وهي شغالة.</p></li>
+        <li data-reveal><span class="mono">03</span><h3>أسلّم وأظبط</h3><p>تنزيل، تشغيل، تدريب اللي هيستخدمه، وأنا موجود بعد التسليم لو حصل حاجة.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="wrap contact-inner">
+      <p class="label" data-reveal><i class="dot" aria-hidden="true"></i> تواصل</p>
+      <h2 class="contact-title" data-reveal>عندك حاجة<br>محتاجة تتعمل؟</h2>
+      <p class="contact-sub" data-reveal>ابعتلي على واتساب وقولي المشكلة في سطرين. هرد عليك وأقولك لو أقدر أساعد أو لأ.</p>
+      <div class="contact-actions" data-reveal>
+        <a class="btn btn-accent btn-lg" href="https://wa.me/201125361945?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%AA%D9%81%D9%88%D9%84%D9%8A%D9%88%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AA%D9%83%D9%84%D9%85%20%D9%85%D8%B9%D8%A7%D9%83." target="_blank" rel="noopener">
+          واتساب <span class="btn-arrow" aria-hidden="true">↖</span>
+        </a>
+        <a class="btn btn-ghost btn-lg" href="mailto:kedzzoy@gmail.com">kedzzoy@gmail.com</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <div>
+        <p class="footer-name">أحمد عاطف</p>
+        <p class="footer-role">مطوّر برمجيات · القاهرة</p>
+      </div>
+    </div>
+    <nav class="footer-nav" aria-label="روابط">
+      <a href="#work">الشغل</a>
+      <a href="#about">عني</a>
+      <a href="#tools">أدوات</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+    <div class="footer-social">
+      <a href="https://github.com/expandaa" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+      <a href="https://wa.me/201125361945" target="_blank" rel="noopener" aria-label="واتساب">واتساب</a>
+      <a href="mailto:kedzzoy@gmail.com" aria-label="إيميل">إيميل</a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span class="mono">© 2026 أحمد عاطف</span>
+    <span class="mono muted">اتبنى بإيد، من غير قوالب.</span>
+  </div>
+</footer>
+
+<div class="cursor" id="cursor" aria-hidden="true"><span></span></div>
+<noscript><p class="wrap" style="padding:2rem 0">المشاريع محتاجة JavaScript تشتغل. لو مش شغال عندك، كلّم أحمد على واتساب.</p></noscript>
+<script src="assets/data/projects.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
